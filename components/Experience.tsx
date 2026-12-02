@@ -23,7 +23,7 @@ const Experience = () => {
                         </CardDescription>
 
                         <ul className="flex flex-col gap-2 text-black ml-2">
-                            <li><span className="text-[#28D8A9]!">-</span> Troubleshoot hardware, software, network, and application issues.</li>
+                            <li><span className="text-[#28D8A9]!">-</span> Troubleshoot software, network, and application issues.</li>
                             <li><span className="text-[#28D8A9]!">-</span> Diagnose problems and identify root causes.</li>
                             <li><span className="text-[#28D8A9]!">-</span> Assist with account access, software, and technical questions.</li>
                             <li><span className="text-[#28D8A9]!">-</span> Document solutions and work with teams to resolve issues.</li>
